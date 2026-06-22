@@ -1,0 +1,36 @@
+{
+  "classification_report": {
+    "cat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 500.0
+    },
+    "dog": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 500.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1000.0
+    }
+  },
+  "summary": {
+    "accuracy": 1.0,
+    "precision_dog": 1.0,
+    "recall_dog": 1.0,
+    "f1_dog": 1.0,
+    "roc_auc": 1.0
+  }
+}
